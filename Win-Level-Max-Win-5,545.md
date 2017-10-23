@@ -17,10 +17,10 @@ e.g.  1,251 - 2500
 
 --------
 
-WIN MEGA  :  ≥ 50x TOTAL BET = 150 x TOTAL BET  
-e.g.  751 - 1000
+WIN MEGA  :  ≥ 50x TOTAL BET = 250 x TOTAL BET  
+e.g.  2501 - 12,500
 
 
 ------
-WIN EPIC  : ≥ 150x TOTAL BET
-e.g.  1001
+WIN EPIC  : ≥ 250x TOTAL BET
+e.g.  12,501
