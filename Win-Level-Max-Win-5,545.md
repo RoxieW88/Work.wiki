@@ -1,4 +1,4 @@
-TOTAL BET : KRW 50
+Example  TOTAL BET : KRW 50
 ----------
 WIN SMALL : ≤ TOTAL BET = 2x TOTAL BET 
 e.g.  1 - 100
